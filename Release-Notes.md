@@ -1,0 +1,8 @@
+
+* ___2017-04-14___
+  
+  This update contains numerous improvements:
+
+  * sensor notice/alert function is carefully re-designed, now it is more human readable and easier to understand.
+  * real-time charting is completely rewritten. There are two types of charting, each one has its own merits.
+  * and others.
