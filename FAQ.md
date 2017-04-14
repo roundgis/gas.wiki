@@ -7,6 +7,9 @@ System FAQ
 
    2. Why Should I use?
       * [System Advantage](https://github.com/roundgis/gas/wiki/System-Advantage)
+  
+   3. How long will you maintain the system and How often do you update the system?
+      * as long as possible :) Technically We operate a LTS policy to all systems we have. The duration is case by case but usually it is no less than 36 months. We release new version irregularly. 
 
 2. Installation
       * Hardware Installation (On Site)
