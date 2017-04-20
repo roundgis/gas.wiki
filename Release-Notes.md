@@ -1,4 +1,10 @@
 
+* ___2017-04-20___
+
+  This update contains numerous bug fixes.
+
+&nbsp;
+
 * ___2017-04-14___
   
   This update contains numerous improvements:
