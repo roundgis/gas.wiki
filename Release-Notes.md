@@ -4,6 +4,8 @@
 
   Device Offline/Online Notice has been rewritten in order to avoid sending duplicate emails.
 
+&nbsp;
+
 * ___2017-04-20___
 
   This update contains numerous bug fixes.
