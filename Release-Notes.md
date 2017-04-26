@@ -1,3 +1,8 @@
+* ___2017-04-26___
+
+  Supports New type of notice: Device Online. Enable this notice via set notice. 
+
+  Device Offline/Online Notice has been rewritten in order to avoid sending duplicate emails.
 
 * ___2017-04-20___
 
