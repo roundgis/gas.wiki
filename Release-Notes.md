@@ -1,3 +1,9 @@
+* ___2017-05-01___
+
+  * Data Log export is available. In data log UI, there is a button "export". Press "export" button to generate an excel format report. A "download" link will show once generation succeeds.
+
+&nbsp;
+
 * ___2017-04-26___
 
   * Supports New type of notice: Device Online. Enable this notice via set notice. 
