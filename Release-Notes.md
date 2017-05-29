@@ -2,6 +2,8 @@
 
   * Conditional Action is now available. When the user-defined condition meets, actions will be activated automatically. This feature can be used to protect your machines and crops or enhance your productivity.
 
+&nbsp;
+
 * ___2017-05-01___
 
   * Data Log export is available. In data log UI, there is a button "export". Press "export" button to generate an excel format report. A "download" link will show once generation succeeds.
