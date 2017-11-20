@@ -1,6 +1,6 @@
 ### Introduction
 
-rgyabby a7 (rgy_a7) is a solution for greenhouse automatics, precision farming, environment monitoring and other relevant applications.
+gas is a solution for greenhouse automatics, precision farming, environment monitoring and other relevant applications.
 
 &nbsp;
 
@@ -37,4 +37,4 @@ rgyabby a7 (rgy_a7) is a solution for greenhouse automatics, precision farming, 
 
 ### Customization 
 
-rgy_a7 is service oriented, fully supports Http API access and easy to integrate. Some users might have their own ideas how the system works. Don't panic, customization is always available.
+gas is service oriented, fully supports Http API access and easy to integrate. Some users might have their own ideas how the system works. Don't panic, customization is always available.
