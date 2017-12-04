@@ -1,6 +1,8 @@
 * ___2017-12-04___
   
-  A new version of Conditional Action is available. From now on, Conditional Action is renamed to Switch Action Trigger. Switch Action Trigger supports multiple switches and sensors.
+  * A new version of Conditional Action is available. From now on, Conditional Action is renamed to Switch Action Trigger. Switch Action Trigger supports multiple switches and sensors.
+
+&nbsp;
 
 * ___2017-05-29___
 
