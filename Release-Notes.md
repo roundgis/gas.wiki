@@ -1,3 +1,7 @@
+* ___2017-12-04___
+  
+  A new version of Conditional Action is available. From now on, Conditional Action is renamed to Switch Action Trigger. Switch Action Trigger supports multiple switches and sensors.
+
 * ___2017-05-29___
 
   * Conditional Action is now available. When the user-defined condition meets, actions will be activated automatically. This feature can be used to protect your machines and crops or enhance your productivity.
