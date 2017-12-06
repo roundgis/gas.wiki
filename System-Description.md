@@ -1,6 +1,6 @@
 ### Introduction
 
-gas is a solution for greenhouse automatics, precision farming, environment monitoring and other relevant applications.
+GAS is a solution for greenhouse automatics, precision farming, environment monitoring and other relevant applications.
 
 &nbsp;
 
