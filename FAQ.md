@@ -30,21 +30,7 @@ System FAQ
 
 
 3. Usage
-      * What version of GAS should I use?
-         
-         GAS has two versions: a7 and a10. a7 is the first version, cloud based and has been used by many Asia clients. a10 is the next generation solution, wireless based and supports offline use.
-
-      * What will happen if network is broken when switch is on?
-        
-        For a7 there are two cases:
-          1. Duration of switch on > 4 minutes. Switch will be off automatically after 4 minutes. 
-          2. Duration of switch on <= 4 minutes. Switch will be off when time is up.
-          In summary: switches won't be on forever.
-
-        For a10, due to it can run without internet, so there is no effect.
-
       * Is system functional after network offline?
-
-          a7 requires full functional network, so it won't work. a10 doesn't require internet.
+          GAS doesn't require internet.
         
         
