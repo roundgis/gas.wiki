@@ -8,11 +8,17 @@ GAS is a solution for greenhouse automatics, precision farming, environment moni
 
 1. Easy to use, designed for non-IT users
 
-2. Universal access. Users can use the system on any web-enabled computer, tablet and smart phone.
+2. solar powered, support USB
 
-3. Real-Time alerts. (Know immediately when something is wrong).
+3. wireless, no hassle of network cabling
 
-4. and more.
+4. scalable
+
+5. easy to install
+
+6. affordable
+
+7. modularized, install on demand
 
 &nbsp;
 
