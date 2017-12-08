@@ -30,9 +30,9 @@ GAS has four parts:
 
    GAS control is based on Zigbee techonlogy which has been widely using in industry, agriculture and science. Users can use GAS control to switch on/off AC, irrigation and etc. Users can take advantage from GAS scheduling for repeatable tasks. GAS control is easy to install and no need to change the existing networks.
 
-2. 传感器
+2. Sensor
 
-    传感器使用基于USB接口的可插拔式设计, 使用时仅需把传感器和供电模块连接即可使用。安装方便，用户几乎不需要做额外的配置。目前该系统支持如下类型的传感器:
+   GAS sensors are easy to install and zero configuration. GAS supports following sensors  
     1. 空气温/湿度
     2. EC
     3. 土壤含水量
