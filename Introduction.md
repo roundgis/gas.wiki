@@ -24,11 +24,11 @@ GAS is a solution for greenhouse automatics, precision farming, environment moni
 
 ### Functions
 
-GAS分为四部分:
+GAS has four parts:
 
-1. 控制
+1. Control
 
-    GAS的控制为基于Zigbee终端的开关控制。可以广泛应用于灯光、灌溉、空调和卷帘等的开关。使用特有的排程功能可以预先制定何时开关，无需人工干预，极大提高管理效率。GAS开关安装便利, 无需对现有的供电线路进行改造。
+   GAS control is based on Zigbee techonlogy which has been widely using in industry, agriculture and science. Users can use GAS control to switch on/off AC, irrigation and etc. Users can take advantage from GAS scheduling for repeatable tasks. GAS control is easy to install and no need to change the existing networks.
 
 2. 传感器
 
