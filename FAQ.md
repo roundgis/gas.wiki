@@ -3,7 +3,7 @@ System FAQ
 
 1. General
    1. What is GAS?
-      * GAS is a greenhouse automatics engine. It contains numerous functions which are used to manage greenhouse, planting and monitoring. see [System Description](https://github.com/roundgis/gas/wiki/System-Description) for detail.
+      * GAS is a greenhouse automatics engine. see [Introduction](https://github.com/roundgis/gas/wiki/Introduction) for detail.
 
    2. Why Should I use?
       * [System Advantage](https://github.com/roundgis/gas/wiki/System-Advantage)
