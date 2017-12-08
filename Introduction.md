@@ -24,20 +24,29 @@ GAS is a solution for greenhouse automatics, precision farming, environment moni
 
 ### Functions
 
-1. Real-time data from sensor. Currently, We support following sensors:
-    1. air temperature
-    2. air humidity 
-    3. ec
-    4. soil moisture
-    5. soil temperature 
-    6. and others 
+GAS分为四部分:
 
-2. Remote control switch, Authorized users can turn switches on/off via their computer or smart phone. A typical use case is irrigation.
+1. 控制
 
-3. Scheduling with minimal supervision, Users can create their own schedules to run jobs such as irrigation, air conditioner, lights, etc.
+    GAS的控制为基于Zigbee终端的开关控制。可以广泛应用于灯光、灌溉、空调和卷帘等的开关。使用特有的排程功能可以预先制定何时开关，无需人工干预，极大提高管理效率。GAS开关安装便利, 无需对现有的供电线路进行改造。
 
-4. Flexible notice/alert scheme, Users are able to create their own conditions to trigger notices.
-> We only support email notice at the moment. SMS and other means will be available later on.
+2. 传感器
+
+    传感器使用基于USB接口的可插拔式设计, 使用时仅需把传感器和供电模块连接即可使用。安装方便，用户几乎不需要做额外的配置。目前该系统支持如下类型的传感器:
+    1. 空气温/湿度
+    2. EC
+    3. 土壤含水量
+    4. 土壤温度
+    5. 光照
+    6. 烟雾
+
+3. 供电
+
+   GAS提供太阳能供电模块, 传感器和其他设备插上即可使用，无论安装或使用均极为简便
+
+4. 管理
+
+   GAS管理无需互联网即可工作，用户在现场可以通过Wifi接入系统进行管理。如果不在现场，只要温室可以接入互联网，用户亦可透过特有的云端透传技术远程监控温室，达到远程和本地都可方便管理
 
 &nbsp;
 
