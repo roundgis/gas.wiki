@@ -5,11 +5,11 @@ Selected Users
    The school use GAS to manage its fungus greenhouse. Scheduling is used intensively for irrgation and increasing humidity. 
     
 
-2. ___[sericulture institute of chinese academy of agricultural sciences](http://sricaas.cn/)___
+2. ___[Sericulture Institute of Chinese Academy of Agricultural Sciences](http://sricaas.cn/)___
    
    GAS is used for research projects.
 
-3. ___yansha pinghua planting base, Hunan, China___
+3. ___Yansha Pinghua Planting Base, Hunan, China___
    
    GAS is used to manage their greenhouses.
 
