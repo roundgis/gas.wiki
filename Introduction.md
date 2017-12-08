@@ -33,6 +33,7 @@ GAS has four parts:
 2. Sensor
 
    GAS sensors are easy to install and zero configuration. GAS supports following sensors  
+
     1. 空气温/湿度
     2. EC
     3. 土壤含水量
