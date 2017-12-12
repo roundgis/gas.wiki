@@ -44,7 +44,7 @@ GAS has four parts:
 
 3. Power
 
-   GAS is soloar powered.
+   GAS is solar powered.
 
 4. Management
 
