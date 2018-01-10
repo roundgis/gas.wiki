@@ -4,6 +4,8 @@
     
     This login free version is a combination of GIS and IoT technology. Users can explore the environment extensively.
 
+&nbsp;
+
 * ___2017-12-04___
   
   * A new version of Conditional Action is available. From now on, Conditional Action is renamed to Switch Action Trigger. Switch Action Trigger supports multiple switches and sensors.
