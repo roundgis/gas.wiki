@@ -1,6 +1,6 @@
-1. [please click here](http://hk2.rgp2.dyndns.biz/y/a10/login)
+1. [please click here](http://hk2.rgp2.dyndns.biz/y/a10/entry)
 
-2. User Account and password are: test test
+2. For Login version, User Account and password are: test test
 
 3. Demo doesn't support control functions.
 
