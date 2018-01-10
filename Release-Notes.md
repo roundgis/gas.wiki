@@ -1,3 +1,7 @@
+* ___2018-01-05___
+
+  * a new UI is available. for demo please click [this](http://hk2.rgp2.dyndns.biz/y/a10/v/gmapgroup/root)
+
 * ___2017-12-04___
   
   * A new version of Conditional Action is available. From now on, Conditional Action is renamed to Switch Action Trigger. Switch Action Trigger supports multiple switches and sensors.
