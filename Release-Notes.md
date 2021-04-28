@@ -1,6 +1,6 @@
 * ___2018-01-05___
 
-  * A login free version is available. please click [this](http://hk2.rgp2.dyndns.biz/y/a10/entry) for demo.
+  * A login free version is available.
     
     This login free version is a combination of GIS and IoT technology. Users can explore the environment extensively.
 
