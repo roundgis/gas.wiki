@@ -6,6 +6,6 @@ GAS is the latest solution for modern greenhouse management.
 
 &nbsp;
 
-欢迎来到 GAS wiki
+歡迎來到 GAS wiki
 
-GAS(温室自动化系统)是为现代农业准备的解决方案
+GAS(溫室自動化系統)是為現代農業準備的解決方案
